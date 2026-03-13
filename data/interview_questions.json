@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "question": "What is a Binary Search Tree?",
+    "answer": "A Binary Search Tree is a tree data structure where the left subtree contains smaller values and the right subtree contains larger values."
+  },
+  {
+    "id": 2,
+    "topic": "Data Structures",
+    "difficulty": "Easy",
+    "question": "What is a Linked List?",
+    "answer": "A Linked List is a linear data structure where each element is a separate object, and each element points to the next one in the sequence."
+  },
+  {
+    "id": 3,
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "question": "What is an AVL Tree?",
+    "answer": "An AVL Tree is a self-balancing binary search tree where the difference between heights of left and right subtrees cannot be more than one for all nodes."
+  },
+  {
+    "id": 4,
+    "topic": "Data Structures",
+    "difficulty": "Medium",
+    "question": "Explain tree traversal.",
+    "answer": "Tree traversal refers to visiting each node in a tree data structure exactly once. Common methods include inorder, preorder, and postorder traversal."
+  },
+  {
+    "id": 5,
+    "topic": "Data Structures",
+    "difficulty": "Hard",
+    "question": "What is a Red-Black Tree?",
+    "answer": "A Red-Black Tree is a self-balancing binary search tree with an extra bit for denoting the color of the node, either red or black, ensuring balance."
+  },
+  {
+    "id": 6,
+    "topic": "Algorithms",
+    "difficulty": "Easy",
+    "question": "What is Bubble Sort?",
+    "answer": "Bubble Sort is a simple sorting algorithm that repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order."
+  },
+  {
+    "id": 7,
+    "topic": "Algorithms",
+    "difficulty": "Easy",
+    "question": "Explain Binary Search.",
+    "answer": "Binary Search is an efficient algorithm for finding an item from a sorted list of items by repeatedly dividing the search interval in half."
+  },
+  {
+    "id": 8,
+    "topic": "Algorithms",
+    "difficulty": "Medium",
+    "question": "What is Quick Sort?",
+    "answer": "Quick Sort is a divide-and-conquer algorithm that picks an element as a pivot and partitions the given array around the picked pivot."
+  },
+  {
+    "id": 9,
+    "topic": "Algorithms",
+    "difficulty": "Medium",
+    "question": "Explain Merge Sort.",
+    "answer": "Merge Sort is a divide-and-conquer algorithm that divides the input array into two halves, calls itself for the two halves, and then merges the two sorted halves."
+  },
+  {
+    "id": 10,
+    "topic": "Algorithms",
+    "difficulty": "Hard",
+    "question": "What is the Traveling Salesman Problem?",
+    "answer": "The Traveling Salesman Problem is an NP-hard problem in combinatorial optimization where the goal is to find the shortest possible route that visits each city exactly once and returns to the origin city."
+  },
+  {
+    "id": 11,
+    "topic": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "What is a Process?",
+    "answer": "A Process is an instance of a computer program that is being executed, consisting of the program code and its current activity."
+  },
+  {
+    "id": 12,
+    "topic": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "What is a Thread?",
+    "answer": "A Thread is the smallest sequence of programmed instructions that can be managed independently by a scheduler."
+  },
+  {
+    "id": 13,
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Explain Deadlock.",
+    "answer": "Deadlock is a situation in computing where two or more processes are unable to proceed because each is waiting for the other to release a resource."
+  },
+  {
+    "id": 14,
+    "topic": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "What is Virtual Memory?",
+    "answer": "Virtual Memory is a memory management technique that provides an idealized abstraction of the storage resources that are actually available on a given machine."
+  },
+  {
+    "id": 15,
+    "topic": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Explain the Banker's Algorithm.",
+    "answer": "The Banker's Algorithm is a resource allocation and deadlock avoidance algorithm developed by Edsger Dijkstra that tests for safety by simulating the allocation for predetermined maximum possible amounts of all resources."
+  },
+  {
+    "id": 16,
+    "topic": "DBMS",
+    "difficulty": "Easy",
+    "question": "What is a Database?",
+    "answer": "A Database is an organized collection of structured information, or data, typically stored electronically in a computer system."
+  },
+  {
+    "id": 17,
+    "topic": "DBMS",
+    "difficulty": "Easy",
+    "question": "What is SQL?",
+    "answer": "SQL stands for Structured Query Language, a standard language for storing, manipulating, and retrieving data in databases."
+  },
+  {
+    "id": 18,
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "Explain Normalization.",
+    "answer": "Normalization is the process of organizing data in a database to reduce redundancy and improve data integrity."
+  },
+  {
+    "id": 19,
+    "topic": "DBMS",
+    "difficulty": "Medium",
+    "question": "What is a Primary Key?",
+    "answer": "A Primary Key is a unique identifier for each record in a database table."
+  },
+  {
+    "id": 20,
+    "topic": "DBMS",
+    "difficulty": "Hard",
+    "question": "Explain ACID properties.",
+    "answer": "ACID stands for Atomicity, Consistency, Isolation, Durability, which are properties that guarantee reliable processing of database transactions."
+  },
+  {
+    "id": 21,
+    "topic": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "What is TCP/IP?",
+    "answer": "TCP/IP is a suite of communication protocols used to interconnect network devices on the internet."
+  },
+  {
+    "id": 22,
+    "topic": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "What is HTTP?",
+    "answer": "HTTP stands for Hypertext Transfer Protocol, a protocol for transmitting hypermedia documents over the internet."
+  },
+  {
+    "id": 23,
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Explain the OSI Model.",
+    "answer": "The OSI Model is a conceptual framework used to describe the functions of a networking system in seven layers."
+  },
+  {
+    "id": 24,
+    "topic": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "What is DNS?",
+    "answer": "DNS stands for Domain Name System, a hierarchical decentralized naming system for computers connected to the internet."
+  },
+  {
+    "id": 25,
+    "topic": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Explain TCP Three-Way Handshake.",
+    "answer": "The TCP Three-Way Handshake is a method used in a TCP/IP network to create a connection between a local host/client and server."
+  }
+]

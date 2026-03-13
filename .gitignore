@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Project specific
+endee-data/
+backend/interview_questions_embeddings.npy
+backend/interview_questions_store.json
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

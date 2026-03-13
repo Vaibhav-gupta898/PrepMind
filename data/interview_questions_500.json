@@ -1,0 +1,3502 @@
+[
+    {
+        "id": 1,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is a Binary Search Tree?",
+        "answer": "A Binary Search Tree is a tree data structure where the left subtree contains smaller values and the right subtree contains larger values."
+    },
+    {
+        "id": 2,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 3,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 4,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 5,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 6,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 7,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 8,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 9,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 10,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 11,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 12,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 13,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 14,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 15,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 16,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 17,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 18,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 19,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 20,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 21,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 22,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 23,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 24,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 25,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 26,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 27,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 28,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 29,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 30,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 31,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 32,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 33,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 34,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 35,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 36,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 37,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 38,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 39,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 40,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 41,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 42,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 43,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 44,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 45,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 46,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 47,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 48,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 49,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 50,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 51,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 52,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 53,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 54,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 55,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 56,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 57,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 58,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 59,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 60,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 61,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 62,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 63,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 64,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 65,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 66,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 67,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 68,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 69,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 70,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 71,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 72,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 73,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 74,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 75,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 76,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 77,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 78,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 79,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 80,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 81,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 82,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 83,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 84,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 85,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 86,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 87,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is the time complexity of operation X in Binary Search Tree?",
+        "answer": "[Data Structures] The time complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 88,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 89,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 90,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 91,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 92,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 93,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 94,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 95,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 96,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What are the use cases of Binary Search Tree?",
+        "answer": "[Data Structures] Use cases for Binary Search Tree include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 97,
+        "topic": "Data Structures",
+        "difficulty": "Easy",
+        "question": "Explain the difference between Stack and Queue.",
+        "answer": "[Data Structures] Stack is... whereas Queue is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 98,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 99,
+        "topic": "Data Structures",
+        "difficulty": "Hard",
+        "question": "What is a Binary Search Tree?",
+        "answer": "[Data Structures] A Binary Search Tree is a data structure... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 100,
+        "topic": "Data Structures",
+        "difficulty": "Medium",
+        "question": "How do you implement a Binary Search Tree?",
+        "answer": "[Data Structures] To implement a Binary Search Tree, you... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 101,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 102,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 103,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 104,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 105,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 106,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 107,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 108,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 109,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 110,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 111,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 112,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 113,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 114,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 115,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 116,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 117,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 118,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 119,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 120,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 121,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 122,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 123,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 124,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 125,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 126,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 127,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 128,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 129,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 130,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 131,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 132,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 133,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 134,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 135,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 136,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 137,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 138,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 139,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 140,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 141,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 142,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 143,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 144,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 145,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 146,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 147,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 148,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 149,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 150,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 151,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 152,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 153,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 154,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 155,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 156,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 157,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 158,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 159,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 160,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 161,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 162,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 163,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 164,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 165,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 166,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 167,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 168,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 169,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 170,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 171,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 172,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 173,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 174,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 175,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 176,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 177,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 178,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 179,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 180,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 181,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 182,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 183,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 184,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 185,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 186,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "Explain the time complexity of Quick Sort.",
+        "answer": "[Algorithms] The time complexity of Quick Sort is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 187,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 188,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 189,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 190,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 191,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 192,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 193,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 194,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 195,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 196,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 197,
+        "topic": "Algorithms",
+        "difficulty": "Easy",
+        "question": "How does Quick Sort work?",
+        "answer": "[Algorithms] Quick Sort works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 198,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "When would you use Quick Sort over Bubble Sort?",
+        "answer": "[Algorithms] You would use Quick Sort when... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 199,
+        "topic": "Algorithms",
+        "difficulty": "Medium",
+        "question": "What is the space complexity of Quick Sort?",
+        "answer": "[Algorithms] The space complexity is O(...). (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 200,
+        "topic": "Algorithms",
+        "difficulty": "Hard",
+        "question": "What is Quick Sort?",
+        "answer": "[Algorithms] Quick Sort is an algorithm that... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 201,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 202,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 203,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 204,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 205,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 206,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 207,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 208,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 209,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 210,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 211,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 212,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 213,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 214,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 215,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 216,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 217,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 218,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 219,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 220,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 221,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 222,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 223,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 224,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 225,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 226,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 227,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 228,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 229,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 230,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 231,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 232,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 233,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 234,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 235,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 236,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 237,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 238,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 239,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 240,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 241,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 242,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 243,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 244,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 245,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 246,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 247,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 248,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 249,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 250,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 251,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 252,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 253,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 254,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 255,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 256,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 257,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 258,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 259,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 260,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 261,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 262,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 263,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 264,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 265,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 266,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 267,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 268,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 269,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 270,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 271,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 272,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 273,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 274,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 275,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 276,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 277,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 278,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 279,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 280,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 281,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 282,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 283,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 284,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 285,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 286,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 287,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 288,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 289,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 290,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 291,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 292,
+        "topic": "Operating Systems",
+        "difficulty": "Hard",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 293,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 294,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 295,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 296,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is the difference between Paging and Segmentation?",
+        "answer": "[Operating Systems] Paging is... while Segmentation is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 297,
+        "topic": "Operating Systems",
+        "difficulty": "Medium",
+        "question": "How does OS handle Paging?",
+        "answer": "[Operating Systems] The OS handles it by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 298,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "What is Paging in OS?",
+        "answer": "[Operating Systems] Paging is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 299,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Explain Paging.",
+        "answer": "[Operating Systems] Paging refers to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 300,
+        "topic": "Operating Systems",
+        "difficulty": "Easy",
+        "question": "Why is Paging important?",
+        "answer": "[Operating Systems] It is important because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 301,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 302,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 303,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 304,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 305,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 306,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 307,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 308,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 309,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 310,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 311,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 312,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 313,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 314,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 315,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 316,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 317,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 318,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 319,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 320,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 321,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 322,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 323,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 324,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 325,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 326,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 327,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 328,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 329,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 330,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 331,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 332,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 333,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 334,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 335,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 336,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 337,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 338,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 339,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 340,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 341,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 342,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 343,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 344,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 345,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 346,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 347,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 348,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 349,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 350,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 351,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 352,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 353,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 354,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 355,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 356,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 357,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 358,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 359,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 360,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 361,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 362,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 363,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 364,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 365,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 366,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 367,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 368,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 369,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 370,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 371,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 372,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 373,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 374,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 375,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 376,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 377,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 378,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 379,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 380,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 381,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 382,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 383,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 384,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What are the properties of ACID properties?",
+        "answer": "[DBMS] The properties include... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 385,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 386,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 387,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 388,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 389,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 390,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 391,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 392,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 393,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 394,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 395,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is the purpose of ACID properties?",
+        "answer": "[DBMS] The purpose is to... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 396,
+        "topic": "DBMS",
+        "difficulty": "Medium",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 397,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 398,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Explain the difference between SQL and NoSQL.",
+        "answer": "[DBMS] SQL is... whereas NoSQL is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 399,
+        "topic": "DBMS",
+        "difficulty": "Hard",
+        "question": "What is ACID properties in a database?",
+        "answer": "[DBMS] ACID properties is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 400,
+        "topic": "DBMS",
+        "difficulty": "Easy",
+        "question": "Write a query to find duplicate emails.",
+        "answer": "[DBMS] SELECT * FROM... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 401,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 402,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 403,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 404,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 405,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 406,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 407,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 408,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 409,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 410,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 411,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 412,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 413,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 414,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 415,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 416,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 417,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 418,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 419,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 420,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 421,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 422,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 423,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 424,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 425,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 426,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 427,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 428,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 429,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 430,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 431,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 432,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 433,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 434,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 435,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 436,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 437,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 438,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 439,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 440,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 441,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 442,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 443,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 444,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 445,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 446,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 447,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 448,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 449,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 450,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 451,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 452,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 453,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 454,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 455,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 456,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 457,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 458,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 459,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 460,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 461,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 462,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 463,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 464,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 465,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 466,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 467,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 468,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 469,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 470,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 471,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 472,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 473,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 474,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 475,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 476,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 477,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 478,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 479,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 480,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 481,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 482,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 483,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Explain the OSI layer for TCP.",
+        "answer": "[Computer Networks] It operates at the... layer. (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 484,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 485,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 486,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 487,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 488,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 489,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 490,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 491,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 492,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "Why do we need TCP?",
+        "answer": "[Computer Networks] We need it because... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 493,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 494,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 495,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 496,
+        "topic": "Computer Networks",
+        "difficulty": "Easy",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 497,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is the difference between TCP and UDP?",
+        "answer": "[Computer Networks] The difference is... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 498,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 499,
+        "topic": "Computer Networks",
+        "difficulty": "Hard",
+        "question": "How does TCP work?",
+        "answer": "[Computer Networks] It works by... (Detailed explanation would go here in a real dataset.)"
+    },
+    {
+        "id": 500,
+        "topic": "Computer Networks",
+        "difficulty": "Medium",
+        "question": "What is TCP?",
+        "answer": "[Computer Networks] TCP is a network... (Detailed explanation would go here in a real dataset.)"
+    }
+]
